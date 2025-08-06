@@ -1,0 +1,1 @@
+Changed footprint U1 from 'Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm' to 'RF_Module:ESP32-C3-DevKitM-1': : OK

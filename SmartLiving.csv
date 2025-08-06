@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"D1,D2,D3,D4","4","BAV16W","","","","Diode_SMD:D_SOD-123","https://www.diodes.com/assets/Datasheets/ds30086.pdf"
+"J1,J2","2","Screw_Terminal_01x04","","","","TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-04P_1x04_P5.00mm","~"
+"J3","1","Screw_Terminal_01x02","","","","TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm","~"
+"K1,K2,K3,K4","4","SANYOU_SRD_Form_C","","","","Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C","http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
+"pzem1","1","~","","","","Pzem:PZEM_FOOTPRINT",""
+"Q1,Q2,Q3,Q4","4","BC548","","","","Package_TO_SOT_THT:TO-92_Inline","https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
+"U1","1","ESP32-S3","","","","RF_Module:ESP32-C3-DevKitM-1","https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
